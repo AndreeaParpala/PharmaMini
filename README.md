@@ -1,3 +1,19 @@
+PharmaMini
+
+PharmaMini is a web application developed as part of my Bachelor's thesis. It helps users quickly check the availability of medicines, reserve products in the pharmacy and receive general pharmaceutical information through an AI assistant.
+## Getting Started
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
