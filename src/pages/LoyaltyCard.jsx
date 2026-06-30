@@ -6,7 +6,7 @@ export default function LoyaltyCard() {
   const [activeCard, setActiveCard] = useState("basic");
   const [open, setOpen] = useState(false);
 
-  const userPoints = 0; 
+const userPoints = Number(localStorage.getItem("puncte")) || 0;
 
   const cards = {
     basic: {

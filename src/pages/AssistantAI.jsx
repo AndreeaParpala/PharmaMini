@@ -50,30 +50,33 @@ export default function AssistantAI() {
     ) {
       return "Stoc medicamente";
     }
+if (
+  intrebare.includes("tuse") ||
+  intrebare.includes("răceală") ||
+  intrebare.includes("raceala") ||
+  intrebare.includes("febră") ||
+  intrebare.includes("febra") ||
+  intrebare.includes("durere") ||
+  intrebare.includes("doare") ||
+  intrebare.includes("cap") ||
+  intrebare.includes("migren") ||
+  intrebare.includes("gât") ||
+  intrebare.includes("gat") ||
+  intrebare.includes("alergie") ||
+  intrebare.includes("simptom")
+) {
+  return "Simptome";
+}
+   if (
+  intrebare.includes("rezerv") ||
+  intrebare.includes("rezervare") ||
+  intrebare.includes("comand") ||
+  intrebare.includes("ridicare")
+) {
+  return "Rezervare produs";
+}
 
-    if (
-      intrebare.includes("rezerv") ||
-      intrebare.includes("produs") ||
-      intrebare.includes("comand")
-    ) {
-      return "Rezervare produs";
-    }
-
-    if (
-      intrebare.includes("tuse") ||
-      intrebare.includes("răceală") ||
-      intrebare.includes("raceala") ||
-      intrebare.includes("febră") ||
-      intrebare.includes("febra") ||
-      intrebare.includes("durere") ||
-      intrebare.includes("gât") ||
-      intrebare.includes("gat") ||
-      intrebare.includes("alergie") ||
-      intrebare.includes("simptom")
-    ) {
-      return "Simptome";
-    }
-
+  
     if (
       intrebare.includes("eroare") ||
       intrebare.includes("nu merge") ||
